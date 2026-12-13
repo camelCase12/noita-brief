@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 112" width="620" height="112" role="img" aria-label="Out of 125 possible base-5 trigrams from 0 to 124, only 0 through 82 appear">
+  <defs>
+    <style>
+      .paper { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1; }
+      .lbl-used { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ffffff; }
+      .lbl-empty { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #6b7280; }
+      .tick { font: 500 12px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #4b5563; }
+    </style>
+  </defs>
+
+  <rect class="paper" x="0.5" y="0.5" width="619" height="111" rx="8"/>
+
+  <!-- Bar total width: 540px (x=40..580). 83/125 * 540 = 358.56 -> 359px; 42/125 * 540 = 181px -->
+  <path d="M 46,30 L 399,30 L 399,66 L 46,66 Q 40,66 40,60 L 40,36 Q 40,30 46,30 Z" fill="#2563eb"/>
+  <path d="M 399,30 L 574,30 Q 580,30 580,36 L 580,60 Q 580,66 574,66 L 399,66 Z" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+
+  <text class="lbl-used" x="219" y="53" text-anchor="middle">83 used</text>
+  <text class="lbl-empty" x="490" y="53" text-anchor="middle">42 never appear</text>
+
+  <text class="tick" x="40" y="88" text-anchor="start">0</text>
+  <text class="tick" x="394" y="88" text-anchor="end">82</text>
+  <text class="tick" x="404" y="88" text-anchor="start" fill="#9ca3af">83</text>
+  <text class="tick" x="580" y="88" text-anchor="end" fill="#9ca3af">124</text>
+</svg>

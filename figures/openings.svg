@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 286" width="460" height="286" role="img" aria-label="The nine eye messages each start with a unique symbol followed by 66 and 5">
+  <defs>
+    <style>
+      .paper { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1; }
+      .hdr-b { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1d4ed8; }
+      .hdr-a { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #b45309; }
+      .msg { font: 500 13px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #6b7280; }
+      .open { font: 700 14px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #1d4ed8; }
+      .same { font: 600 14px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #92400e; }
+      .dots { font: 400 14px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #9ca3af; }
+    </style>
+  </defs>
+
+  <rect class="paper" x="0.5" y="0.5" width="459" height="285" rx="8"/>
+
+  <!-- Soft column highlight bands -->
+  <rect x="108" y="42" width="60" height="222" rx="6" fill="#eff6ff"/>
+  <rect x="184" y="42" width="96" height="222" rx="6" fill="#fef3c7" fill-opacity="0.55"/>
+
+  <!-- Tiny plain column notes -->
+  <text class="hdr-b" x="138" y="29" text-anchor="middle">all 9 different</text>
+  <text class="hdr-a" x="232" y="29" text-anchor="middle">same in all 9</text>
+
+  <!-- 9 rows, y starts at 62, pitch 24 -->
+  <g transform="translate(0, 62)">
+    <text class="msg" x="62" y="0">E1</text>
+    <text class="open" x="138" y="0" text-anchor="middle">50</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">48  62  13  …</text>
+  </g>
+  <g transform="translate(0, 86)">
+    <text class="msg" x="62" y="0">W1</text>
+    <text class="open" x="138" y="0" text-anchor="middle">80</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">…</text>
+  </g>
+  <g transform="translate(0, 110)">
+    <text class="msg" x="62" y="0">E2</text>
+    <text class="open" x="138" y="0" text-anchor="middle">36</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">…</text>
+  </g>
+  <g transform="translate(0, 134)">
+    <text class="msg" x="62" y="0">W2</text>
+    <text class="open" x="138" y="0" text-anchor="middle">76</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">…</text>
+  </g>
+  <g transform="translate(0, 158)">
+    <text class="msg" x="62" y="0">E3</text>
+    <text class="open" x="138" y="0" text-anchor="middle">63</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">…</text>
+  </g>
+  <g transform="translate(0, 182)">
+    <text class="msg" x="62" y="0">W3</text>
+    <text class="open" x="138" y="0" text-anchor="middle">34</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">…</text>
+  </g>
+  <g transform="translate(0, 206)">
+    <text class="msg" x="62" y="0">E4</text>
+    <text class="open" x="138" y="0" text-anchor="middle">27</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">…</text>
+  </g>
+  <g transform="translate(0, 230)">
+    <text class="msg" x="62" y="0">W4</text>
+    <text class="open" x="138" y="0" text-anchor="middle">77</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">…</text>
+  </g>
+  <g transform="translate(0, 254)">
+    <text class="msg" x="62" y="0">E5</text>
+    <text class="open" x="138" y="0" text-anchor="middle">33</text>
+    <text class="same" x="210" y="0" text-anchor="middle">66</text>
+    <text class="same" x="256" y="0" text-anchor="middle">5</text>
+    <text class="dots" x="304" y="0">…</text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 202" width="620" height="202" role="img" aria-label="At step 9, floor(75*s/p) lands at 51.17 giving 51, while round(74*s/p) lands at 50.49 giving 50">
+  <defs>
+    <style>
+      .paper { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1; }
+      .formula { font: 600 13px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #1f2937; }
+      .res-miss { font: 700 13px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #dc2626; }
+      .res-hit { font: 700 13px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #1d4ed8; }
+      .tick { font: 500 11.5px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #6b7280; }
+      .bin { font: 500 12px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #6b7280; }
+      .bin-miss { font: 700 12.5px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #dc2626; }
+      .bin-hit { font: 700 12.5px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #1d4ed8; }
+      .pin { font: 600 11.5px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect class="paper" x="0.5" y="0.5" width="619" height="201" rx="8"/>
+
+  <!-- Scale: x in [172..532] = 360px for [49.0..52.0] (120px per integer) -->
+  <!-- 49.0=172, 49.5=232, 50.0=292, 50.5=352, 51.0=412, 51.5=472, 52.0=532 -->
+
+  <!-- Row 1: Truncation -->
+  <text class="formula" x="32" y="61">floor(75·s/p)</text>
+
+  <rect x="172" y="42" width="120" height="30" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1"/>
+  <rect x="292" y="42" width="120" height="30" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <rect x="412" y="42" width="120" height="30" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+
+  <text class="bin" x="232" y="61" text-anchor="middle">49</text>
+  <text class="bin" x="352" y="61" text-anchor="middle">50</text>
+  <text class="bin-miss" x="472" y="61" text-anchor="middle">51</text>
+
+  <!-- Pin at 51.1687 -> 172 + 2.1687*120 = 432.2 -->
+  <line x1="432" y1="36" x2="432" y2="75" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="432" cy="42" r="4" fill="#dc2626"/>
+  <text class="pin" x="432" y="29" text-anchor="middle" fill="#dc2626">51.17</text>
+
+  <text class="tick" x="172" y="88" text-anchor="middle">49</text>
+  <text class="tick" x="292" y="88" text-anchor="middle">50</text>
+  <text class="tick" x="412" y="88" text-anchor="middle">51</text>
+  <text class="tick" x="532" y="88" text-anchor="middle">52</text>
+
+  <text class="res-miss" x="556" y="61">→ 51</text>
+
+  <!-- Row 2: Rounding -->
+  <text class="formula" x="32" y="151">round(74·s/p)</text>
+
+  <rect x="172" y="132" width="60" height="30" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1"/>
+  <rect x="232" y="132" width="120" height="30" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+  <rect x="352" y="132" width="120" height="30" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <rect x="472" y="132" width="60" height="30" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1"/>
+
+  <text class="bin-hit" x="292" y="151" text-anchor="middle">50</text>
+  <text class="bin" x="412" y="151" text-anchor="middle">51</text>
+
+  <!-- Pin at 50.4864 -> 172 + 1.4864*120 = 350.4 -->
+  <line x1="350.4" y1="126" x2="350.4" y2="165" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="350.4" cy="132" r="4" fill="#1d4ed8"/>
+  <text class="pin" x="350.4" y="119" text-anchor="middle" fill="#1d4ed8">50.49</text>
+
+  <text class="tick" x="232" y="178" text-anchor="middle">49.5</text>
+  <text class="tick" x="352" y="178" text-anchor="middle">50.5</text>
+  <text class="tick" x="472" y="178" text-anchor="middle">51.5</text>
+
+  <text class="res-hit" x="556" y="151">→ 50</text>
+</svg>

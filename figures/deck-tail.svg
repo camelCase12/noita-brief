@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="640" height="232" role="img" aria-label="Descending shuffle fills slots 82 down to 74, and swap 3 parks card 80 in slot 27 for swap 8 to retrieve">
+  <defs>
+    <style>
+      .paper { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1; }
+      .muted { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #6b7280; }
+      .note { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #374151; }
+      .idx { font: 500 11.5px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #6b7280; }
+      .val { font: 700 15px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #111827; }
+      .val-b { font: 700 15px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #1d4ed8; }
+      .msg { font: 500 12px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #4b5563; }
+      .cell { fill: #f9fafb; stroke: #d1d5db; stroke-width: 1; }
+      .cell-b { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.3; }
+      .step { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #374151; }
+      .sm-val { font: 700 13px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #111827; }
+      .sm-val-b { font: 700 13px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; fill: #1d4ed8; }
+    </style>
+    <marker id="arrL" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 9,5 L 0,9 z" fill="#6b7280"/>
+    </marker>
+    <marker id="arrSwap" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0,1 L 9,5 L 0,9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect class="paper" x="0.5" y="0.5" width="639" height="231" rx="8"/>
+
+  <!-- Right-to-left fill direction -->
+  <line x1="576" y1="26" x2="64" y2="26" stroke="#9ca3af" stroke-width="1.3" marker-end="url(#arrL)"/>
+  <rect x="228" y="15" width="184" height="20" fill="#ffffff"/>
+  <text class="muted" x="320" y="30" text-anchor="middle">shuffle fills slots 82 down to 74</text>
+
+  <!-- 9 slots across x=48..592 (pitch 60px, width 52px) -->
+  <g transform="translate(48, 56)">
+    <!-- 74: 50 -->
+    <text class="idx" x="26" y="-6" text-anchor="middle">74</text>
+    <rect class="cell" x="0" y="0" width="52" height="36" rx="5"/>
+    <text class="val" x="26" y="23" text-anchor="middle">50</text>
+    <text class="msg" x="26" y="54" text-anchor="middle">E1</text>
+
+    <!-- 75: 80 (highlighted) -->
+    <text class="idx" x="86" y="-6" text-anchor="middle">75</text>
+    <rect class="cell-b" x="60" y="0" width="52" height="36" rx="5"/>
+    <text class="val-b" x="86" y="23" text-anchor="middle">80</text>
+    <text class="msg" x="86" y="54" text-anchor="middle">W1</text>
+
+    <!-- 76: 36 -->
+    <text class="idx" x="146" y="-6" text-anchor="middle">76</text>
+    <rect class="cell" x="120" y="0" width="52" height="36" rx="5"/>
+    <text class="val" x="146" y="23" text-anchor="middle">36</text>
+    <text class="msg" x="146" y="54" text-anchor="middle">E2</text>
+
+    <!-- 77: 76 -->
+    <text class="idx" x="206" y="-6" text-anchor="middle">77</text>
+    <rect class="cell" x="180" y="0" width="52" height="36" rx="5"/>
+    <text class="val" x="206" y="23" text-anchor="middle">76</text>
+    <text class="msg" x="206" y="54" text-anchor="middle">W2</text>
+
+    <!-- 78: 63 -->
+    <text class="idx" x="266" y="-6" text-anchor="middle">78</text>
+    <rect class="cell" x="240" y="0" width="52" height="36" rx="5"/>
+    <text class="val" x="266" y="23" text-anchor="middle">63</text>
+    <text class="msg" x="266" y="54" text-anchor="middle">E3</text>
+
+    <!-- 79: 34 -->
+    <text class="idx" x="326" y="-6" text-anchor="middle">79</text>
+    <rect class="cell" x="300" y="0" width="52" height="36" rx="5"/>
+    <text class="val" x="326" y="23" text-anchor="middle">34</text>
+    <text class="msg" x="326" y="54" text-anchor="middle">W3</text>
+
+    <!-- 80: 27 -->
+    <text class="idx" x="386" y="-6" text-anchor="middle">80</text>
+    <rect class="cell" x="360" y="0" width="52" height="36" rx="5"/>
+    <text class="val" x="386" y="23" text-anchor="middle">27</text>
+    <text class="msg" x="386" y="54" text-anchor="middle">E4</text>
+
+    <!-- 81: 77 -->
+    <text class="idx" x="446" y="-6" text-anchor="middle">81</text>
+    <rect class="cell" x="420" y="0" width="52" height="36" rx="5"/>
+    <text class="val" x="446" y="23" text-anchor="middle">77</text>
+    <text class="msg" x="446" y="54" text-anchor="middle">W4</text>
+
+    <!-- 82: 33 -->
+    <text class="idx" x="506" y="-6" text-anchor="middle">82</text>
+    <rect class="cell" x="480" y="0" width="52" height="36" rx="5"/>
+    <text class="val" x="506" y="23" text-anchor="middle">33</text>
+    <text class="msg" x="506" y="54" text-anchor="middle">E5</text>
+  </g>
+
+  <line x1="48" y1="128" x2="592" y2="128" stroke="#f3f4f6" stroke-width="1.5"/>
+
+  <!-- Bottom: simple two-line illustration of the repeated index 27 -->
+  <g transform="translate(48, 158)">
+    <text class="step" x="0" y="5">Swap 3</text>
+    <text class="muted" x="62" y="5">slot 27</text>
+    <rect class="cell" x="108" y="-12" width="38" height="26" rx="4"/>
+    <text class="sm-val" x="127" y="5" text-anchor="middle">27</text>
+
+    <line x1="156" y1="1" x2="188" y2="1" stroke="#2563eb" stroke-width="1.5" marker-start="url(#arrSwap)" marker-end="url(#arrSwap)"/>
+
+    <rect class="cell-b" x="198" y="-12" width="38" height="26" rx="4"/>
+    <text class="sm-val-b" x="217" y="5" text-anchor="middle">80</text>
+    <text class="muted" x="244" y="5">slot 80</text>
+
+    <text class="note" x="312" y="5">puts 27 in slot 80, parks 80 in slot 27</text>
+  </g>
+
+  <g transform="translate(48, 198)">
+    <text class="step" x="0" y="5">Swap 8</text>
+    <text class="muted" x="62" y="5">slot 27</text>
+    <rect class="cell-b" x="108" y="-12" width="38" height="26" rx="4"/>
+    <text class="sm-val-b" x="127" y="5" text-anchor="middle">80</text>
+
+    <line x1="156" y1="1" x2="188" y2="1" stroke="#2563eb" stroke-width="1.5" marker-start="url(#arrSwap)" marker-end="url(#arrSwap)"/>
+
+    <rect class="cell" x="198" y="-12" width="38" height="26" rx="4"/>
+    <text class="sm-val" x="217" y="5" text-anchor="middle">75</text>
+    <text class="muted" x="244" y="5">slot 75</text>
+
+    <text class="note" x="312" y="5">moves 80 into slot 75</text>
+  </g>
+</svg>
